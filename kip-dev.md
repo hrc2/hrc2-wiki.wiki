@@ -10,3 +10,6 @@
 1. Download and Install [Android Studio](https://developer.android.com/studio/index.html)
 1. Clone the [RMS](https://bitbucket.org/BennyMegidish/rms/src) and [RMS Android Extension](https://bitbucket.org/milab/rms-android-extension/src) Bitbucket Repos to a common directory
 1. For an example - clone the [Kip Vitra](https://bitbucket.org/kipteam/kipvitra/src) Repo into the same directory
+
+## Troubleshooting
+- If you are getting a "missing platform" or "Failed to find target" error, make sure you have the necessary Android SDK installed. In Android Studio go to `Preferences > Appearance and Behavior > System Settings > Android SDK`. At time of writing, this was version 24.
