@@ -27,7 +27,7 @@ Vyo reference: https://docs.google.com/document/d/1y1HZu1D3vB3zkabMPM_WKXCjGNUwU
 
 First, ensure that the motors are properly oriented; the string should loop through the channel counter-clockwise (in the direction of the green arrow). If it loops through the opposite direction (in the direction of the red arrow), the motor will spool incorrectly and the direction of the head will be reversed. If this occurs at any point, it's easiest to turn off the motors (remove power) and manually rotate the wheels to the correct orientation.
 
-![](https://github.com/psychomugs/proj_blossom/blob/master/images/IMG_7410.JPG)
+![](https://github.com/guyhoffman/hrc2-wiki/blob/master/images/IMG_7410.jpeg)
 
 Connect to the robot and begin the command line utility.
 ```
@@ -38,15 +38,15 @@ Then command the robot to the reset position by typing `reset`.
 
 Take the top part (with the platform attached, suspended by double-looped rubber bands) and place it on the bottom part, aligning the front attachment point (opposite of the motor) with the string channel of the first motor, threading the cable for the XL-320 motor on the top through the center.
 
-![](https://github.com/psychomugs/proj_blossom/blob/master/images/IMG_7403.JPG)
-![](https://github.com/psychomugs/proj_blossom/blob/master/images/IMG_7404.JPG)
+![](https://github.com/guyhoffman/hrc2-wiki/blob/master/images/IMG_7403.JPG)
+![](https://github.com/guyhoffman/hrc2-wiki/blob/master/images/IMG_7404.JPG)
 
 For each string from the bottom part, thread it through the holes directly in front of the inverted bolts on the top plate.
 NOTE: the rubber band is only removed here so as to not obscure the attachment point. Keep it looped through the "hook" in the plate.
 
-![](https://github.com/psychomugs/proj_blossom/blob/master/images/IMG_7405.JPG)
+![](https://github.com/guyhoffman/hrc2-wiki/blob/master/images/IMG_7405.JPG)
 
 Loop the string clockwise around the bolt, between the two nuts, and tighten the top nut. Looping the string clockwise will further secure the string as the nut is tightened. With the robot at the reset position, the height of the plate should be approximately even with the seam between the top and bottom parts of the spine (second photo).
 
-![](https://github.com/psychomugs/proj_blossom/blob/master/images/IMG_7406.JPG)
-![](https://github.com/psychomugs/proj_blossom/blob/master/images/IMG_7407.JPG)
+![](https://github.com/guyhoffman/hrc2-wiki/blob/master/images/IMG_7406.JPG)
+![](https://github.com/guyhoffman/hrc2-wiki/blob/master/images/IMG_7407.JPG)
