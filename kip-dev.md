@@ -9,4 +9,4 @@
 ## Setting up the Workspace
 1. Download and Install [Android Studio](https://developer.android.com/studio/index.html)
 1. Clone the [RMS](https://bitbucket.org/BennyMegidish/rms/src) and [RMS Android Extension](https://bitbucket.org/milab/rms-android-extension/src) Bitbucket Repos to a common directory
-1. For an example - clone the [Kip Vitra](https://bitbucket.org/kipteam/kipvitra/src) Repo
+1. For an example - clone the [Kip Vitra](https://bitbucket.org/kipteam/kipvitra/src) Repo into the same directory
