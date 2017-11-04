@@ -1,28 +1,8 @@
-# Project Blossom - Setting Up
+# Project Blossom - Software 
 
-This Wiki should get you up and running from the mechatronics / software perspective. 
+This Wiki should get you up and running from the software perspective. 
 
-Vyo reference: https://docs.google.com/document/d/1y1HZu1D3vB3zkabMPM_WKXCjGNUwU_DcMiqBjjEJEH0/edit#heading=h.d74n7oc4u4w9
-
-## What you need
-
-| Part                     | Supplier  | SKU         |
-| ------------------------ | ----------|-------------| 
-| Raspberry Pi with WiFi   |           |	     | 
-| 12V / 5A Power supply    | Adafruit  | [352](https://www.adafruit.com/product/352)	     | 
-| Stripboard    |  |   | 
-| DC 2.1mm jack to screw terminal block    | Adafruit  | [368](https://www.adafruit.com/product/368)	     | 
-| SR05S7V2 Linear Regulator  DC DC Converter 9V - 34V to 7.2V 500mA   |  |     | 
-| UBEC DC/DC 5V Step Down (Buck) Converter    | Adafruit  | [1385](https://www.adafruit.com/product/1385) 
-| Dynamixel Wires    |    | 	     | 
-| Jumper Wires    |  | 	     | 
-
-## Hardware Connections
-
-
-## Software
-
-### RPI Side
+## RPI Side
 
 1. Install the latest Raspbian
 1. Upgrade the OS:
@@ -53,7 +33,7 @@ Add to the end of the file
 More info: http://www.tldp.org/HOWTO/Serial-HOWTO-4.html , 
 http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/
 
-### PC / Mac Side
+## PC / Mac Side
 
 1. Download and install IntelliJ IDEA 
 1. Download and Install Java SE SDK (Last found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html), but you can search "Java SE Development Kit Downloads")
