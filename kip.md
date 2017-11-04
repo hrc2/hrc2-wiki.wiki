@@ -1,4 +1,6 @@
-# Setting up Kip1
+# Setting up Kip
+
+
 
 # Hardware
 
