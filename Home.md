@@ -7,3 +7,4 @@ Here are some quick links:
 | Setup Guides  | Lab Procedures |
 | ------------- | ------------- |
 |  [[Kip\|kip]] |  |
+|  [[Blossom\|blossom]] |  |
