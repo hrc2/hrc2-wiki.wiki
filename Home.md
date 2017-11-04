@@ -4,7 +4,7 @@ Here are some quick links:
 
 
 
-| Setup Guides  | Lab Procedures |
-| ------------- | ------------- |
-|  [[Kip\|kip]] |  |
-|  [[Blossom\|blossom]] |  |
+| Build Guides  | Dev Setup Guides | Lab Procedures |
+| ------------- | ------------- | ------------- |
+|  [[Kip\|kip-build]] | [[Kip\|kip-software]] |
+|  [[Blossom\|blossom-build]] | [[Blossom\|blossom-software]] |
