@@ -1,4 +1,4 @@
-# Kip - Software 
+# Kip - Software Dev Guide
 
 <img src="http://milab.idc.ac.il/wp-content/uploads/2017/03/kip-4.jpg" width="250">
 
