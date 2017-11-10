@@ -2,9 +2,13 @@ Welcome to the HRC^2 Wiki, your one-stop destination for all the lab's procedure
 
 Here are some quick links:
 
+## Robot Guides
 
+| | Build Guides  | Software Dev Guides | Demo Guides |
+-------------| ------------- | ------------- | ------------- | 
+**Kip** |  [[Build Kip\|kip-build]] | [[Kip Dev Guide\|kip-dev]] | [[Demo Kip\|kip-demo]] |
+**Blossom** |  [[Build Blossom\|blossom-build]] | [[Blossom Dev Guide\|blossom-dev]] | 
 
-| Build Guides  | Software Dev Guides | Demo Guides | Lab Procedures |
-| ------------- | ------------- | ------------- | ------------- |
-|  [[Build Kip\|kip-build]] | [[Kip Dev Guide\|kip-dev]] | [[Demo Kip\|kip-demo]] |
-|  [[Build Blossom\|blossom-build]] | [[Blossom Dev Guide\|blossom-dev]] | ||
+## Lab Procedures
+
+* [[Video Procedures|proc-video]]
