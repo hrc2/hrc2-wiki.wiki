@@ -1,5 +1,9 @@
 # Video Shooting and Editing Guideline
 
+### Informative Names
+
+Yes, we know it takes up to 1.2 seconds, but there's not many things less fun than having to find a file named `IMG234.MOV`. Thanks for naming your file with an informative name! 
+
 ### Do not shoot vertical video
 
 Nuff said:
