@@ -11,4 +11,4 @@ Here are some quick links:
 
 ## Lab Procedures
 
-* [[Video Procedures|proc-video]]
+* [[Video Shooting / Editing Procedures|proc-video]]
