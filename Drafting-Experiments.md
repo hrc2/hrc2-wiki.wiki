@@ -2,18 +2,32 @@ Do you have a great idea for a new HRI experiment. The best way to start is to w
 
 Here's a structure that could prove useful:
 
-1. **Research Question:** Often easiest to formulate if you start it with "Whether and to what extent..."
+### 1. **Research Question:** 
 
-2. **Hypotheses:** H1: "We hypothesize that..." (this should be concrete, not a question);  H2, H3, etc
+Often easiest to formulate if you start it with "Whether and to what extent..."
 
-3. **Materials:** Are you using a specific robot, sensors, objective measures, specific questionnaires (best to use existing / validated questionnaires)
+### 2. **Hypotheses:** 
 
-4. **Procedure:** (narrative of what happens in the experiment - keep this short and simple to get initial feedback.
+H1: "We hypothesize that..." (this should be concrete, not a question);  H2, H3, etc
 
-5. **Proposed timeline:** include building any technology (software, hardware), piloting, data collection, analysis. Best to think in week increments (W1, W2, etc)
+### 3. **Materials:** 
 
-This is usually good for a first stab. Next you would want to address these two important questions, as a draft at first:
+Are you using a specific robot, sensors, objective measures, specific questionnaires (best to use existing / validated questionnaires)
 
-1. **Prior Work:** What do we know about your area or research question? ("Research shows that people do A..")
+### 4. **Procedure:** 
 
-2. **Gap:** What is important but we do not know, leading to your research question above.
+Narrative of what happens in the experiment - keep this short and simple to get initial feedback.
+
+### 5. **Proposed timeline:** 
+
+Include building any technology (software, hardware), piloting, data collection, analysis. Best to think in week increments (W1, W2, etc) with a start date
+
+This is usually good for a first stab. If you're in the right direction, you would want to address these two important questions. Also keep them short, as a draft, at first:
+
+### 1. **Prior Work:** 
+
+What do we know about your area or research question? ("Research shows that people do A..") Include citations.
+
+### 2. **Gap:** 
+
+What is important but we do not know, leading to your research question above.
