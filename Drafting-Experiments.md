@@ -18,7 +18,7 @@ Are you using a specific robot, sensors, objective measures, specific questionna
 
 Narrative of what happens in the experiment. "Participants enter a room with the robot on a table..." Keep this short and simple to get initial feedback. Usually one or two paragraphs is enough.
 
-### 5. **Proposed timeline:** 
+### 5. **Timeline:** 
 
 Include building any technology (software, hardware), piloting, data collection, analysis. Best to think in week increments (W1, W2, etc) with a start date.
 
