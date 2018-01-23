@@ -1,4 +1,4 @@
-# Video Shooting and Editing Guideline
+# Video Shooting and Editing Guidelines
 
 ### Informative Names
 
