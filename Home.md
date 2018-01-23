@@ -12,3 +12,8 @@ Here are some quick links:
 ## Lab Procedures
 
 * [[Video Shooting / Editing Procedures|proc-video]]
+* [[Writing an Experimental Research Draft|experiment-draft]]
+
+## Resources
+
+* [[Publication Venues for HRI|Venues-for-HRI-Research]]
