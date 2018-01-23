@@ -11,8 +11,8 @@ Here are some quick links:
 
 ## Lab Procedures
 
-* [[Video Shooting / Editing Procedures|proc-video]]
-* [[Writing an Experimental Research Draft|experiment-draft]]
+* [[Video Shooting / Editing Procedures|Video Guidelines]]
+* [[Writing an Experimental Research Draft|Drafting Experiment]]
 
 ## Resources
 
