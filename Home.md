@@ -12,7 +12,7 @@ Here are some quick links:
 ## Lab Procedures
 
 * [[Video Shooting / Editing Procedures|Video Guidelines]]
-* [[Writing an Experimental Research Draft|Drafting Experiment]]
+* [[Writing an Experimental Research Draft|Drafting Experiments]]
 
 ## Resources
 
