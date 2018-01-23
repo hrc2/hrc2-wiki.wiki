@@ -22,7 +22,9 @@ Narrative of what happens in the experiment. "Participants enter a room with the
 
 Include building any technology (software, hardware), piloting, data collection, analysis. Best to think in week increments (W1, W2, etc) with a start date.
 
-This is usually good for a first stab. If you're in the right direction, you would want to address these two important questions. Also keep them short, as a draft, at first:
+***
+
+This is usually good for a first stab. If you're in the right direction, you would want to address these two important questions next. Also keep them short, as a draft, at first:
 
 ### 1. **Prior Work:** 
 
