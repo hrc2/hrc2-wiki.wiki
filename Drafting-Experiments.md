@@ -12,11 +12,11 @@ H1: "We hypothesize that..." (this should be concrete, not a question);  H2, H3,
 
 ### 3. **Materials:** 
 
-Are you using a specific robot, sensors, objective measures, specific questionnaires (best to use existing / validated questionnaires).
+Are you using a specific robot, sensors, objective measures, specific questionnaires (best to use existing / validated questionnaires). If you are at a very early stage, you could leave the measures for a later stage.
 
 ### 4. **Procedure:** 
 
-Narrative of what happens in the experiment - keep this short and simple to get initial feedback. Usually one or two paragraphs is enough.
+Narrative of what happens in the experiment. "Participants enter a room with the robot on a table..." Keep this short and simple to get initial feedback. Usually one or two paragraphs is enough.
 
 ### 5. **Proposed timeline:** 
 
