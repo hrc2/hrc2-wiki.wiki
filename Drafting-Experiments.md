@@ -1,0 +1,19 @@
+Do you have a great idea for a new HRI experiment. The best way to start is to write a quick draft and circulate it for comments.
+
+Here's a structure that could prove useful:
+
+1. **Research Question:** Often easiest to formulate if you start it with "Whether and to what extent..."
+
+2. **Hypotheses:** H1: "We hypothesize that..." (this should be concrete, not a question);  H2, H3, etc
+
+3. **Materials:** Are you using a specific robot, sensors, objective measures, specific questionnaires (best to use existing / validated questionnaires)
+
+4. **Procedure:** (narrative of what happens in the experiment - keep this short and simple to get initial feedback.
+
+5. **Proposed timeline:** include building any technology (software, hardware), piloting, data collection, analysis. Best to think in week increments (W1, W2, etc)
+
+This is usually good for a first stab. Next you would want to address these two important questions, as a draft at first:
+
+1. **Prior Work:** What do we know about your area or research question? ("Research shows that people do A..")
+
+2. **Gap:** What is important but we do not know, leading to your research question above.
