@@ -21,5 +21,7 @@ Here are some the venues you should be looking at for related work and for publi
 * [ToCHI](https://tochi.acm.org/) - Human-Computer Interaction
 * [IJRR](http://journals.sagepub.com/home/ijr) - General robotics
 * [IEEE RAL](http://www.ieee-ras.org/publications/ra-l) - General robotics
+* [IS](https://benjamins.com/#catalog/journals/is/main) - Human-Computer Interaction
 * [CiHB](https://www.journals.elsevier.com/computers-in-human-behavior) - Psychology
 * [IJSR](http://www.springer.com/engineering/control/journal/12369) - Social robotics
+* [MTI](http://www.mdpi.com/journal/mti) - Human-Computer Interaction
