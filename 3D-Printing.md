@@ -1,3 +1,4 @@
+# Software
 Download Z-Suite:
 https://support.zortrax.com/downloads/
 
@@ -13,3 +14,38 @@ Select `Print` and choose the options:
 - Select an appropriate layer thickness, quality, and infill.
 - Support angle of 45^deg works best
 - Keep fan speed on auto.
+
+Select `Prepare to Print` then `Save to Print` and save the `*.zcode` file to a `ZORTRAX` SD card.
+* The SD card **must** be named `ZORTRAX` otherwise it will not be recognized by the printer.
+* There is a limit to the number of designs that can be on the SD card until the printers cannot read it.
+
+# Printing
+Insert the SD card into the printer.
+
+Navigate to `Models` and select the model.
+
+Check:
+- Print dimensions/time seem reasonable.
+- There is enough material and there are no kinks in the material.
+- The material spool unravels easily.
+
+Lightly sand the print bed with sandpaper.
+
+Begin print.
+
+# Removing print
+Use the metal "spatulas" to remove the print.
+* If the print is difficult to remove, removing the print bed might make it easier: https://support.zortrax.com/removing-the-print-m200/
+
+# Maintenance
+## Removing filament
+## Loading filament
+
+# Troubleshooting
+## Filament not extruding
+- Check that the motor extruder cable (the flat bundle of wires) is properly connected.
+## Prints not completing
+- Ensure that there is enough material.
+
+Tips:
+- The M300 takes longer to heat up due to the larger bed, so printing on the M200 is preferable.
