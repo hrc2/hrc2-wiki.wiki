@@ -1,6 +1,6 @@
 ### Motivation: Why does it matter? 
 
-### Lit Review: What Has been done?
+### Lit Review: What has been done?
 
 And, what is the gap?
 
