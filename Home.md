@@ -13,6 +13,7 @@ Here are some quick links:
 
 * [[Video Shooting / Editing Procedures|Video Guidelines]]
 * [[Writing an Experimental Research Draft|Drafting Experiments]]
+* [[Writing a Research Paper|Four Questions for Writing a Research Paper]]
 
 ## Resources
 
