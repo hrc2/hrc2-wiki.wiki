@@ -20,7 +20,7 @@ Narrative of what happens in the experiment. "Participants enter a room with the
 
 ### 5. **Timeline:** 
 
-Include building any technology (software, hardware), piloting, data collection, analysis. Best to think in week increments (W1, W2, etc) with a start date.
+Include building any technology (software, hardware), piloting, data collection, analysis. Best to think in week increments (W1, W2, etc) with a start date. [[Mermaid Gantt Charts|https://mermaidjs.github.io/gantt.html]] can be useful for that.
 
 ***
 
