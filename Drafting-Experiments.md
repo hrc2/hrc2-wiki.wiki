@@ -33,3 +33,5 @@ What do we know about your area or research question? ("Research shows that peop
 ### 2. **Gap:** 
 
 What is important but we do not know, leading to your research question above.
+
+See also: [[Writing a Research Paper|Four-Questions-for-Writing-a-Research-Paper]]
