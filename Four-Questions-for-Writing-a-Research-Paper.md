@@ -37,4 +37,5 @@ This section evaluates the outcomes of the evaluation. Again, this is highly dep
 # Additional Resources
 
 * [[Ten simple rules for structuring papers |http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619]]
+   * <img src="http://journals.plos.org/ploscompbiol/article/figure/image?size=large&download=&id=10.1371/journal.pcbi.1005619.g001" width="300">
 * [[How to Write a First Class Paper|https://www.nature.com/articles/d41586-018-02404-4]]
