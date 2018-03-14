@@ -4,7 +4,7 @@ Each project has a shared [[Box folder|https://cornell.app.box.com]], in which y
 Please put any images, photos, graphs, and videos you have in your folder, using the following organization convention:
 
 * Within each project there are only top-level folders named `YYYY-MM-STAGE` (i.e. `2018-03-HRI2018-Demo`, `2017-09-User-Study`)
-* There van be have more than one “stage” in the same month
+* There can be more than one “stage” in the same month
 * There is a single additional folder named `Public Media` where you save the best images / videos for sharing with the public and the press.
 * Within each folder, you are free to use any organization, but if there are a lot of images and videos, you may want to have an `Images` and `Videos` subfolder
 
