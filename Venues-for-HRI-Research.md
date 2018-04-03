@@ -13,6 +13,7 @@ Here are some the venues you should be looking at for related work and for publi
 * [TEI](https://tei.acm.org/2018) - Embodied Interfaces
 * [IROS](https://www.iros2018.org) - General robotics
 * [DIS](http://dis2018.org) - Design focused
+* [MOCO](https://www.movementcomputing.org/) - Movement focused
 * [ICSR](http://icsoro.org) - Social robotics
 
 ### Journals:
