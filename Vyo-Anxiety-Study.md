@@ -2,17 +2,29 @@
 
 
 **Background**
-Today’s home robots interact with users mainly to provide information, entertainment, and smart home features. In the future, they may serve additional roles, including anxiety and stress management. One of the advantages of robots over other technologies is their ability to use body language and gestures and not only verbal dialog.
+
+University students face frequent stressors, including exams. Such stressors are known to increase state anxiety, or the level of stress at a particular moment.  Test Anxiety affects about 16-20% of the student population. Aside from stress, adverse effects of test anxiety in postsecondary school students include decreased performance, GPA, and expectation of success. Relaxation training is one form of behavioral treatment which can reduce test anxiety. Breathing exercises such as pranayama breathing are a common form of relaxation training, and can decrease perceived anxiety and heart rate.
+
+Recently, physically embodied robots and user interfaces have been developed which guide the user's breath in order to reduce anxiety. Netherlands startup Somnox and the Media Innovation Lab (miLab) from the Interdisciplinary Center in Hertsliya, Israel have both created robotic pillows designed to breathe against the user to help them fall sleep Both robots breathe at a certain rate to encourage the user to sync their breath with the pillow, and in turn feel more relaxed as they try to sleep. Meanwhile, researchers at Stanford University have developed a technique that uses peripheral visual cues on a computer screen to slow students' breath as they work. While effects of these cues did not last throughout the duration of the students' work, they were able to significantly reduce the students' breathing rates.
+
+This study design  utilizes the relaxing effects of deep breathing along with previous HRI and Human-Computer Interaction  designs to examine how physically embodied home robots can be used to reduce state anxiety. As home robots become more integrated into users' lives, there is a greater potential to introduce anxiety-reducing techniques into the robots' behavior.
 
 **Research Question**
-This study will investigate whether and to what extent a home robot can reduce anxiety in teenagers through (a) their own “breathing” movements, (b) using explicit breathing exercises with the user, and (c) nonverbal signals indicating responsiveness to the user. 
+
+This study will investigate whether and to what extent a home robot can reduce anxiety in teenagers through explicit breathing exercises with the user and continued breathing during a stressful task. 
 
 **Hypotheses**
-H1: We hypothesize the mere “breathing” movement of the Vyo robot, prior to a public speaking and/or problem-solving task, will reduce state anxiety in teenagers during these tasks.
-H2: We hypothesize that a structured relaxation exercise, involving “breathing” motions of the Vyo robot, prior to a public speaking and/or problem-solving task will reduce state anxiety in teenagers during these tasks.
-H3: We hypothesize that live nonverbal feedback from the Vyo home robot, including nodding or turning its “head,” will reduce state anxiety in teenagers during public speaking and/or problem solving tasks.
+
+H1: The increase in participants' heart rate (HR) during a stressful task will be smaller in the case where Vyo breathes continuously during the TSST than in the case where Vyo is still.
+
+H2: The decrease in participants' galvanic skin response (GSR) during a stressful task will be smaller in the case where Vyo breathes continuously than in the case where Vyo is still.
+
+H3: The increase in participants' reported state anxiety after a stressful task will be smaller in the case where Vyo breathes continuously than in the case where Vyo is still.
+
+H4: Participants' HR and GSR will return to normal more quickly after a stressful task in the case where Vyo breathes continuously than in the case where Vyo is still.
 
 **Materials**
+
 Robotics: Vyo Robot
 Sensor System: Arduino, Grove Shield, Grove GSR sensor, Grove heart rate sensor, laptop
 Surveys for Assessing Anxiety: Spielberger State-Trait Anxiety Inventory (STAI)
@@ -21,25 +33,19 @@ Recruiting Participants: Cornell SONA System via Department of Communication
 Wizard of Oz: Conference Camera, Google Hangouts, Google Firebase, online WOz tool
 
 **Procedure**
-Experimental Group 1: Participants enter a room with a robot on the table. The participant is connected to the heart-rate monitor and GSR sensor and completes an initial STAI questionnaire. The TSST is administered. Prior to and during this activity, the robot “breathes,” or nods up and down in a breathing motion, on the table. At the end of the TSST, a second STAI questionnaire is administered.
-Experimental Group 2: Participants enter a room with a robot on the table. The participant is connected to the heart-rate monitor and GSR sensor and completes an initial STAI questionnaire. This participant then engages in a guided relaxation exercise with the robot. The TSST is administered, while the robot continues to breathe on the table. At the end of the TSST, a second STAI questionnaire is administered.
-Experimental Group 3: Participants enter a room with a robot on the table. The participant is connected to the heart-rate monitor and GSR sensor and completes an initial STAI questionnaire. The TSST is administered. During the TSST, the robot provides feedback (positively responsive gestures) in the form of physical gestures such as nodding or turning its head. At the end of the TSST, a second STAI questionnaire is administered.
-Control Group: Participants enter a room with a robot on the table. The participant is connected to the heart-rate monitor and GSR sensor and completes an initial STAI questionnaire. The TSST is administered. At the end of the TSST, a second STAI questionnaire is administered.
 
-**Timeline**
-Start Date: Monday, January 29, 2018
-W1: Building sensor data collection system
-W2: Create and submit completed IRB form seeking IRB approval or exemption.
-W3: Design motions of the robot, possibly including various types of breathing, head nodding, etc.
-W3: Obtain surveys and TSST administrators, set up study space layout, including WOZ
-W4: Practice running studies with volunteers
-W5: Pending approval from IRB committee, begin pilot study using SONA
-W6-10: Run 30 studies
-W11-12:  Data analysis
+At the beginning of each experiment, the researcher welcomes the participant into a closed study room, with the Vyo Robot sitting still on the table. After the participant signs a consent form, the researcher attaches a heart rate (HR) sensor and a galvanic skin response (GSR) sensor to the participant's non-dominant hand. The researcher leaves the room, and the participant has five minutes to relax so that their HR and GSR can settle.
 
-**Prior Work**
-Prior work in this area includes the Somnox pillow robot that breathes to relax sleeping users and the MyReLeaf breathing pattern device that regulates breathing for use during anxiety attacks or for general stress relaxation.  In addition, robotic gestures have been used in previous studies by Dr. Guy Hoffman (“Robot responsiveness to human disclosure affects social impression and appeal,” “Machines as a Source of Consolation: Robot Responsiveness Increases Human Approach Behavior and Desire for Companionship“) and found to positively influence the behavior of the participant towards the robot.  By combining previous work on breathing robots and gestures, the Vyo robot may impact a participant’s state anxiety.
+After five minutes, the researcher returns and administers a twenty question survey representing the state-anxiety section of the State-Trait Anxiety Inventory. Then, the researcher leaves again as the participant engages in a guided breathing exercise with Vyo. The breathing exercise is played as an audio clip and the robot participates in the exercise with the user as a peer. The breathing exercise takes about three minutes, and instructs the student to inhale and exhale at various points. During the instructions, Vyo turns and nods its head, establishing itself as a peer. Similar to a type of slow pranayama breathing, the inhale is longer than the exhale. The inhale lasts about four seconds, while the exhale lasts about eight. In addition to relaxing the participant, this exercise establishes Vyo's periodic movements as breathing. For the control group, the robot halts its breathing motion when the exercise has ended. For the experimental group, the robot continues to breathe for the duration of the experiment. 
 
-The script, consent form, debrief form, and other documents related to this study can be found at the following link:
+Then, the researcher leads the participant through an abridged version of the TSST. The test includes ten minutes of preparation for a presentation, a five-minute presentation on why the participant would be a good fit for their dream job, and a five minute math section where the participant is asked to count down from 1022 in steps of thirteen. A camera is placed on the table and directed at the participant throughout the TSST. At the end of the TSST, the participant takes a second STAI survey and then has 15 minutes to relax.
+
+At the end of the experiment, the researcher asks a few interview questions and then removes the sensors, ending the experiment. The start and end times of each activity are tracked throughout the experiment, so that the HR and GSR data can be analyzed correctly.
+
+**DIRECTIONS**
+
+The scripts, consent form, and other documents related to this study can be found in the "Vyo_Anxiety_Study_Documents" folder and zipped folder at the following link:
 [Vyo Anxiety Study Documents](https://cornell.app.box.com/folder/47937861701?date&sortDirection=desc&pageSize=20&pageNumber=0&view=icon)
+An instructions page is available in this folder with links to relevant documents.
+
 
