@@ -48,4 +48,8 @@ The scripts, consent form, and other documents related to this study can be foun
 [Vyo Anxiety Study Documents](https://cornell.app.box.com/folder/47937861701?date&sortDirection=desc&pageSize=20&pageNumber=0&view=icon)
 An instructions page is available in this folder with links to relevant documents.
 
+**REPOSITORY**
 
+The repository for this project can be found here:
+[repository](https://bitbucket.org/lrk66/vyo_anxiety_study_rms/src/master/)
+The code for this project was adapted from previous code created by the HRCC lab.
