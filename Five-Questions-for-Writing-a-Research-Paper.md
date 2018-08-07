@@ -42,9 +42,17 @@ After describing the findings, outcomes, and other results, you follow up with a
 
 # Outlining
 
+At some stage you want to write an outline of your paper. This is a crucial step to make your paper flow and make sense to your readership. In my practice, when I outline, I often start with writing a first draft of the Abstract to lay down the whole argument according to the big questions above. This Abstract will eventually be deleted and rewritten at the end of the process. 
+
+Then you should write down all of the section headings, including subsections. For each subsection, write down a [[topic sentence|https://academicguides.waldenu.edu/writingcenter/paragraphs/topicsentences]] which is a placeholder for the main idea of that subsection. 
+
+You want to have one topic sentence per "future paragraph" in the paper. These sentences should not describe your to-do work ("Describe the results from the questionnaires") but instead should *stand for* the paragraph ("User satisfaction was rated higher for the pre-emptive treatment"). 
+
+When you're done outlining, the whole paper can be read in topic sentences alone and it should flow and make sense. You will rework this outline until that is the case. Take a look at [[this guide|https://academicguides.waldenu.edu/writingcenter/writingprocess/outlining]] for how to think about major and minor points in your outline. 
 
 # Additional Resources
 
 * [[Ten simple rules for structuring papers |http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619]]
-   * <img src="http://journals.plos.org/ploscompbiol/article/figure/image?size=large&download=&id=10.1371/journal.pcbi.1005619.g001" width="300">
 * [[How to Write a First Class Paper|https://www.nature.com/articles/d41586-018-02404-4]]
+* [[Outlining|https://academicguides.waldenu.edu/writingcenter/writingprocess/outlining]]
+* [[Topic Sentences|https://academicguides.waldenu.edu/writingcenter/paragraphs/topicsentences]]
