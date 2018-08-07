@@ -1,6 +1,6 @@
 So, you're writing your first (or 100th) paper, and you're in that stage of "Where do I start?" or maybe you've started writing and it's just not coming together. There are countless approaches and guides to writing; this guide represents my approach. Hopefully it is a useful place to start.
 
-# The Four Questions (and sub-questions)
+# The Five Questions (and sub-questions)
 
 Most research papers are best structured by answering the following five major questions (with some subquestions). This roughly corresponds to the content of the final paper. As a first step, try to clarify to yourself in writing what your answer is to these questions. 
  
