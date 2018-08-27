@@ -1,4 +1,4 @@
-# Software
+# 1. Software
 Download Z-Suite:
 https://support.zortrax.com/downloads/
 
@@ -19,7 +19,7 @@ Select `Prepare to Print` then `Save to Print` and save the `*.zcode` file to a 
 * The SD card **must** be named `ZORTRAX` otherwise it will not be recognized by the printer.
 * There is a limit to the number of designs that can be on the SD card until the printers cannot read it.
 
-# Printing
+# 2. Printing
 Insert the SD card into the printer.
 
 Navigate to `Models` and select the model.
@@ -33,7 +33,7 @@ _Lightly_ sand the print bed with sandpaper.
 
 Begin print.
 
-# Removing print
+# 3. Removing print
 Use the metal "spatulas" to remove the print.
 * If the print is difficult to remove, removing the print bed might make it easier: https://support.zortrax.com/removing-the-print-m200/
 
