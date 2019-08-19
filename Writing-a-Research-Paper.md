@@ -58,3 +58,4 @@ When you're done outlining, the whole paper can be read in topic sentences alone
 * [[Topic Sentences|https://academicguides.waldenu.edu/writingcenter/paragraphs/topicsentences]]
 * [[Four Steps to an Applied Micro Paper|http://www.brown.edu/Research/Shapiro/pdfs/foursteps.pdf]] - General tips for empirical research
 * [[Writing Tips for Ph.D Students|https://faculty.chicagobooth.edu/john.cochrane/research/papers/phd_paper_writing.pdf]]
+* [[Excellent Tips on Good Math Writing|https://www.math.hmc.edu/~su/math131/good-math-writing.pdf]]
