@@ -52,12 +52,19 @@ When you're done outlining, the whole paper can be read in topic sentences alone
 
 # Additional Resources
 
+## To-the-Point Advice:
+* [[Writing Tips for Ph.D Students|https://faculty.chicagobooth.edu/john.cochrane/research/papers/phd_paper_writing.pdf]] - Agree with almost all of it, but some of it is too extreme for reviewers and editors.
+* [[Short tips from Zachary Lipton|http://approximatelycorrect.com/2018/01/29/heuristics-technical-scientific-writing-machine-learning-perspective/#more-620]] - Don't agree with all of it, but most of it is spot on.
+* [[Good Writing by Marc Raibert|https://www.cs.cmu.edu/~pausch/Randy/Randy/raibert.htm]] - Good tips, but a little wordy; ironic for a writing-advice column.
+
+## Structuring
 * [[Ten simple rules for structuring papers |http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619]]
-* [[How to Write a First Class Paper|https://www.nature.com/articles/d41586-018-02404-4]]
+
+## Outlining and Topic Sentences
 * [[Outlining|https://academicguides.waldenu.edu/writingcenter/writingprocess/outlining]]
 * [[Topic Sentences|https://academicguides.waldenu.edu/writingcenter/paragraphs/topicsentences]]
-* [[Good Writing by Marc Raibert|https://www.cs.cmu.edu/~pausch/Randy/Randy/raibert.htm]]
+
+## Other Resources
+* [[How to Write a First Class Paper|https://www.nature.com/articles/d41586-018-02404-4]]
 * [[Four Steps to an Applied Micro Paper|http://www.brown.edu/Research/Shapiro/pdfs/foursteps.pdf]] - General tips for empirical research
-* [[Writing Tips for Ph.D Students|https://faculty.chicagobooth.edu/john.cochrane/research/papers/phd_paper_writing.pdf]]
-* [[Nice tips from Zachary Lipton|http://approximatelycorrect.com/2018/01/29/heuristics-technical-scientific-writing-machine-learning-perspective/#more-620]] - Don't agree with all of it, but most of it is spot on
 * [[Excellent Tips on Good Math Writing|https://www.dropbox.com/s/l5sochi8i348zxn/Su_Some%20Guidelines%20for%20Good%20Mathematical%20Writing.pdf?dl=0]]
