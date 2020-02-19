@@ -53,7 +53,7 @@ When you're done outlining, the whole paper can be read in topic sentences alone
 # Additional Resources
 
 ## To-the-Point Advice:
-* [[Writing Tips for Ph.D Students|https://faculty.chicagobooth.edu/john.cochrane/research/papers/phd_paper_writing.pdf]] - Agree with almost all of it, but some of it is too extreme for reviewers and editors.
+* [[Writing Tips for Ph.D Students by John Cochrane|https://faculty.chicagobooth.edu/john.cochrane/research/papers/phd_paper_writing.pdf]] - Agree with almost all of it, but some of it is too extreme for reviewers and editors.
 * [[Short tips from Zachary Lipton|http://approximatelycorrect.com/2018/01/29/heuristics-technical-scientific-writing-machine-learning-perspective/#more-620]] - Don't agree with all of it, but most of it is spot on.
 * [[Good Writing by Marc Raibert|https://www.cs.cmu.edu/~pausch/Randy/Randy/raibert.htm]] - Good tips, but a little wordy; ironic for a writing-advice column.
 
@@ -67,4 +67,5 @@ When you're done outlining, the whole paper can be read in topic sentences alone
 ## Other Resources
 * [[How to Write a First Class Paper|https://www.nature.com/articles/d41586-018-02404-4]]
 * [[Four Steps to an Applied Micro Paper|http://www.brown.edu/Research/Shapiro/pdfs/foursteps.pdf]] - General tips for empirical research
+* [[Andy Ruina's Report Writing Advice|http://ruina.tam.cornell.edu/research/joining/Practical_Writing_advice.html]] - Great tips for students who don't think of themselves as "writers"
 * [[Excellent Tips on Good Math Writing|https://www.dropbox.com/s/l5sochi8i348zxn/Su_Some%20Guidelines%20for%20Good%20Mathematical%20Writing.pdf?dl=0]]
