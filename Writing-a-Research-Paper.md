@@ -67,5 +67,6 @@ When you're done outlining, the whole paper can be read in topic sentences alone
 ## Other Resources
 * [[How to Write a First Class Paper|https://www.nature.com/articles/d41586-018-02404-4]]
 * [[Four Steps to an Applied Micro Paper|http://www.brown.edu/Research/Shapiro/pdfs/foursteps.pdf]] - General tips for empirical research
+* [[Whitesides' Group: Writing a Paper|https://www.tulane.edu/~lamp/whiteside.pdf]]
 * [[Ruina's Report Writing Advice|http://ruina.tam.cornell.edu/research/joining/Practical_Writing_advice.html]] - Great tips for those who don't think of themselves as "writers"
 * [[Excellent Tips on Good Math Writing|https://www.dropbox.com/s/l5sochi8i348zxn/Su_Some%20Guidelines%20for%20Good%20Mathematical%20Writing.pdf?dl=0]]
